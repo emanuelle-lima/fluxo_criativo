@@ -57,6 +57,16 @@
 
 ---
 
+## Feedback Semiótico (/feedback-semiotico)
+
+| Operação | Tempo estimado | Unidade |
+|----------|----------------|---------|
+| Ler a peça e montar o Bloco 1 (leitura) | cerca de 90 segundos | segundos |
+| Bloco 2 (diagnóstico, testes e placar) | cerca de 90 segundos | segundos |
+| Bloco 3 (plano de ajuste) e mensagem ao mentorado | 2 a 3 minutos | minutos |
+
+---
+
 ## Gestor Pedagógico (/gestor-pedagogico)
 
 | Operação | Tempo estimado | Unidade |

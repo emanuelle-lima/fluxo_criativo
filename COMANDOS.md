@@ -119,6 +119,7 @@ os outros são chamados pelo nome ("usar o instagram-dashboard").
 
 - `/feedback-low-ticket`. Faz correção completa de página de vendas low ticket pela régua v16 do time de criativos.
 - `/feedback-pagina`. Faz correção completa de página de vendas como Nav do Fluxo.
+- `/feedback-semiotico`. Faz o diagnóstico de percepção de uma página de vendas, criativo, anúncio ou produto digital de mentorado pelo Método SINAL (Situar, Inventariar, Nomear, Alinhar, Lapidar), construído a partir da semiótica aplicada.
 
 ## Toolkit
 
