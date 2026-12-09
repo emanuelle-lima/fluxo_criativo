@@ -212,6 +212,10 @@ Confira cada item pela seção correspondente da régua.
 - [ ] **Layout sem sobreposição** (LAYOUT SEM SOBREPOSIÇÃO): nada encavalado em 1440, 1024, 768 e 375 px; imagem nunca estoura a coluna; nada de rolagem horizontal.
 - [ ] **Carregamento e responsividade** (RESPONSIVIDADE e VERIFICAÇÃO FINAL, item 4): abre rápido no celular, imagens leves, nada pula ao rolar.
 
+### Coerência visual com o Quadro (obrigatória)
+
+Ler `.claude/rules/coerencia-visual-quadro.md` antes de avaliar. Escrever o Quadro e a premissa da página, conferir cores, imagens e símbolos contra eles (Testes do Mudo, da Troca e da Etiqueta do Método SINAL), sempre dentro da régua v16: a troca de cor usa uma cor permitida pelo design system fixo e dar o veredito de cada elemento. Os que tiverem Ruído ou Contradiz entram na seção "Coerência visual com o Quadro" do output.
+
 ### Formato de output. Bloco 2
 
 ```
@@ -224,6 +228,9 @@ Confira cada item pela seção correspondente da régua.
 **[Área do problema]**
 Problema: [descrição, citando a regra da régua]
 Correção sugerida: [ação específica]
+
+### Coerência visual com o Quadro
+[Obrigatória quando alguma cor, imagem ou símbolo tiver veredito Ruído ou Contradiz em relação ao Quadro ou à premissa. Formato em `.claude/rules/coerencia-visual-quadro.md`. Se tudo reforça, uma linha em "O que está funcionando".]
 
 ### Prioridade máxima
 [2 ou 3 ajustes críticos de design]

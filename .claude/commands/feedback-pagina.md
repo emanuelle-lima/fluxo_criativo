@@ -20,7 +20,7 @@ Fluxo obrigatório:
 1. Coletar contexto (link, quadro, escopo de análise)
 2. Carregar a página com `mcp__Claude_in_Chrome__read_page`. Se indisponível, usar `web_fetch`
 3. Entregar **BLOCO 1: COPY** e perguntar se quer continuar
-4. Entregar **BLOCO 2: DESIGN** (inclui auditoria Anti-Cara-de-IA) e perguntar se quer continuar
+4. Entregar **BLOCO 2: DESIGN** (inclui auditoria Anti-Cara-de-IA e Coerência visual com o Quadro) e perguntar se quer continuar
 5. Entregar **BLOCO 3: DEPOIMENTOS** e perguntar qual opção de entrega final
 6. Entregar a copy corrigida (se solicitada)
 
@@ -284,7 +284,7 @@ O que você quer que eu analise?
 1. Tente primeiro `mcp__Claude_in_Chrome__read_page` para renderização completa. Se indisponível ou erro de conexão, usar `web_fetch`
 2. Se a página tiver senha ou retornar erro, peça o texto da copy colado diretamente na conversa
 3. Identifique os vídeos do YouTube na página. Anote os links mas **NÃO faça web_fetch nos vídeos**
-4. Identifique a paleta de cores, tipografia e estrutura visual para o Bloco 2
+4. Identifique a paleta de cores, tipografia, imagens, ícones e estrutura visual para o Bloco 2, e anote o Quadro e a premissa que a página defende (para a Coerência visual com o Quadro)
 
 ---
 
@@ -419,6 +419,10 @@ Ler `.claude/skills/paginas/references/anti-ia-design.md` antes de avaliar. Perc
 
 Para cada clichê encontrado, usar a tabela de substituições em `anti-ia-design.md` e recomendar a troca.
 
+### Coerência visual com o Quadro (obrigatória)
+
+Ler `.claude/rules/coerencia-visual-quadro.md` antes de avaliar. Escrever o Quadro e a premissa da página, conferir cores, imagens e símbolos contra eles (Testes do Mudo, da Troca e da Etiqueta do Método SINAL) e dar o veredito de cada elemento. Os que tiverem Ruído ou Contradiz entram na seção "Coerência visual com o Quadro" do output.
+
 ### Formato de output. Bloco 2
 
 ```
@@ -434,6 +438,9 @@ Correção sugerida: [ação específica]
 
 ### Anti-Cara-de-IA. Clichês detectados
 [Lista dos clichês encontrados com a troca recomendada]
+
+### Coerência visual com o Quadro
+[Obrigatória quando alguma cor, imagem ou símbolo tiver veredito Ruído ou Contradiz em relação ao Quadro ou à premissa. Formato em `.claude/rules/coerencia-visual-quadro.md`. Se tudo reforça, uma linha em "O que está funcionando".]
 
 ### Prioridade máxima
 [2-3 ajustes críticos de design]

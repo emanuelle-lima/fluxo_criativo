@@ -141,6 +141,8 @@ Pergunta de continuidade:
 | Vazamento | Dimensão | Nota 1 a 5 | Evidência |
 Índice Valor: X/15 · Índice Diferenciação: X/15 · Índice Conversão: X/15
 
+**Coerência visual com o Quadro** (obrigatória quando alguma cor, imagem ou símbolo tiver Ruído ou Contradiz; formato em `.claude/rules/coerencia-visual-quadro.md`)
+
 **Vazamento principal:** o de menor índice, em 2 ou 3 frases, apontando os sinais que mais pesam nele.
 
 **Acertos:** os sinais com veredito Reforça que precisam ser mantidos.

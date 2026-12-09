@@ -44,6 +44,7 @@ A Parte 2 segue o prompt abaixo, com os ajustes de formato desta seção, que t�
 8. **Termina na última seção.** Sem fechamento, sem despedida e sem seção de prioridades no fim. Isso substitui os itens 6 (seção de prioridades) e 8 (fechamento) do prompt.
 9. **Sem marcação de imagem.** Não escrever "[inserir print aqui]": a usuária coloca as imagens de referência onde quiser.
 10. Sem emojis, sem travessão, sem `---` dentro da mensagem e sem tabela.
+11. **Tema visual obrigatório quando houver desalinhamento.** Se a Parte 1 trouxe a seção "Coerência visual com o Quadro", a mensagem tem um tema próprio sobre ela, na posição da página em que o problema aparece, no formato de `.claude/rules/coerencia-visual-quadro.md` (seção "Na Parte 2").
 
 ## PROMPT DA PARTE 2 (texto da usuária, preservado)
 
