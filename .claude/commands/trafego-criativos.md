@@ -163,3 +163,4 @@ Carregar e respeitar os princípios da seção 16 do SKILL.md. Em especial:
 11. **Uma pergunta por mensagem nas perguntas iniciais.**
 12. **Não perguntar o que o resumo do produto já tem.**
 13. **Não produzir o criativo.** A produção vai para as skills de criação.
+14. **Imagem vista, coerência visual conferida.** Quando a imagem ou o briefing do criativo foi lido, aplicar `.claude/rules/coerencia-visual-quadro.md` (seção "Feedback de anúncios") e trazer a seção "Coerência visual com o Quadro" sempre que cor, imagem ou símbolo não comunicar o Quadro.

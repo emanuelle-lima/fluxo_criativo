@@ -1,6 +1,6 @@
 # Coerência Visual com o Quadro. Padrão de Todo Feedback de Design
 
-> Regra global do Severino. Vale para todo feedback de design: o Bloco 2 do `/feedback-pagina` e do `/feedback-low-ticket`, o `/feedback-semiotico`, feedback de criativo ou anúncio, e qualquer análise visual feita no Modo Consulta.
+> Regra global do Severino. Vale para todo feedback de design: o Bloco 2 do `/feedback-pagina` e do `/feedback-low-ticket`, o `/feedback-semiotico`, o feedback de anúncios (seção "Feedback de anúncios" abaixo), o `/trafego-criativos` quando a imagem do criativo foi vista, e qualquer análise visual feita no Modo Consulta.
 > Base: Método SINAL (`.claude/commands/references/metodo-sinal.md`), seções 2 (Nomear e Alinhar), 3 (Testes do Mudo e da Etiqueta) e 4 (Dicionário de sinais).
 > Não substitui os checklists de design das skills (hierarquia, CTA, legibilidade, anti-cara-de-IA, régua v16): roda junto com eles.
 
@@ -86,6 +86,46 @@ Regras do formato:
 - Linguagem de hipótese: "tende a ser lido como", "pode sugerir". Cor não tem significado universal; o que vale é a combinação e o público.
 - Elemento com veredito Contradiz na primeira dobra entra também na "Prioridade máxima" do bloco.
 - Preferência estética não entra. Se não dá para dizer como o elemento enfraquece o Quadro, ele não vai para a tabela.
+
+## Feedback de anúncios
+
+A mesma conferência vale para o feedback de anúncio, em dois casos:
+
+1. **Anúncio de imagem:** estático, carrossel, card, story ou a capa (thumb) de um vídeo, mandado como print, link da Biblioteca de Anúncios ou arquivo.
+2. **Anúncio com a informação visual de como vai ser produzido:** prompt de imagem, direção de arte, briefing para o designer, descrição de cena, roteiro de vídeo com indicação de cenário, enquadramento, pessoas, cores, texto na tela ou objetos.
+
+Anúncio só com texto (legenda ou copy), sem imagem e sem descrição visual, não leva a seção. Se a usuária disser que existe uma imagem, peça o print antes de fechar o feedback, numa pergunta separada.
+
+**O que muda em relação à página:**
+
+- **O Quadro de referência é o do anúncio.** Escreva o Quadro do produto e a promessa específica daquele anúncio (o gancho). A imagem precisa servir aos dois: ao gancho, para parar o scroll do público certo, e ao Quadro, para que o clique chegue na página esperando o que o produto entrega.
+- **As quatro funções em cadeia** (Método SINAL, seção 6.2). Confira em qual elo o visual quebra:
+  - **Interrupção:** o elemento que para o scroll tem relação com o Quadro, ou para qualquer pessoa, inclusive quem não é público?
+  - **Reconhecimento:** a cena, as pessoas e os objetos são da realidade do público?
+  - **Argumento:** a imagem mostra problema, mecanismo ou resultado (conceito), ou só chama atenção (decoração)?
+  - **Continuidade:** cor, imagem e promessa reaparecem na primeira dobra da página de destino?
+- **O tipo da Mandala define o que o visual precisa provar.** Demonstração mostra o processo, não só o resultado. UGC parece real, sem cara de produção. Comparação usa critérios visuais equivalentes dos dois lados. Antes e depois não promete mais do que o produto entrega. Notícia não imita veículo nem sugere endosso que não existe. Meme não substitui a proposta.
+- **Tela pequena.** A ideia central precisa ser entendida em poucos segundos no celular: texto na imagem legível, um elemento principal, nada que dependa de detalhe minúsculo.
+- **Na peça que ainda vai ser produzida**, avalie a descrição, não uma imagem imaginada: a cena descrita comunica o Quadro? A paleta pedida combina com a promessa e com o preço? Algum objeto ou símbolo descrito puxa para outra história? Aqui, a troca recomendada é o **trecho reescrito** do prompt, da direção de arte ou do roteiro, pronto para colar.
+
+**Formato da seção no feedback de anúncio:** igual ao da página, com duas linhas a mais no topo e uma coluna a mais na tabela:
+
+```
+### Coerência visual com o Quadro
+
+**Quadro:** {transformação do produto}
+**Gancho do anúncio:** {promessa específica desta peça}
+**Tipo da Mandala:** {tipo}
+**O visual precisa transmitir:** {...}
+**O visual transmite hoje:** {...}
+
+| Elemento | Onde | Hoje sugere | Função que quebra (Interrupção, Reconhecimento, Argumento, Continuidade) | Veredito | Por que atrapalha o Quadro | Troca recomendada |
+
+**Efeito no anúncio:** {o que acontece: para o scroll de quem não é público, gera clique que não compra, parece igual aos concorrentes, quebra a expectativa na página}
+**Como validar:** {teste A/B só da imagem com a mesma copy, comparação de CTR e de custo por resultado, conferência da taxa de visita à página}
+```
+
+No `/trafego-criativos`, a seção entra só quando a imagem, a miniatura ou o briefing do criativo foi lido, e fica separada do diagnóstico por métricas: os números dizem **onde** o criativo quebra, a coerência visual sugere **por quê**. Sem ter visto a imagem, nada de seção: a conclusão continua sendo hipótese comportamental (princípio 6 da skill).
 
 ## Na Parte 2 (mensagem ao mentorado)
 

@@ -357,7 +357,7 @@ Vale quando a usuária manda as próprias observações sobre a página, o funil
 
 > Regra completa em `.claude/rules/coerencia-visual-quadro.md`: carregar sempre que houver feedback de design.
 
-Todo feedback de design (Bloco 2 do `/feedback-pagina` e do `/feedback-low-ticket`, `/feedback-semiotico`, feedback de criativo e qualquer análise visual no Modo Consulta) confere se as cores, as imagens e os símbolos comunicam o Quadro e a premissa do produto, usando o Método SINAL (`.claude/commands/references/metodo-sinal.md`). Sempre que algum desses elementos não comunicar (veredito Ruído ou Contradiz), a resposta traz a seção **"Coerência visual com o Quadro"**, com o elemento, o que ele sugere hoje, por que enfraquece o Quadro, a troca concreta e como validar. Na Parte 2, o achado vira um tema próprio da mensagem ao mentorado, sem termos técnicos.
+Todo feedback de design (Bloco 2 do `/feedback-pagina` e do `/feedback-low-ticket`, `/feedback-semiotico`, feedback de anúncio de imagem ou de anúncio com a descrição visual de como vai ser produzido (prompt, direção de arte, roteiro com cenas), `/trafego-criativos` quando a imagem do criativo foi vista e qualquer análise visual no Modo Consulta) confere se as cores, as imagens e os símbolos comunicam o Quadro e a premissa do produto, usando o Método SINAL (`.claude/commands/references/metodo-sinal.md`). Sempre que algum desses elementos não comunicar (veredito Ruído ou Contradiz), a resposta traz a seção **"Coerência visual com o Quadro"**, com o elemento, o que ele sugere hoje, por que enfraquece o Quadro, a troca concreta e como validar. Na Parte 2, o achado vira um tema próprio da mensagem ao mentorado, sem termos técnicos.
 
 ---
 

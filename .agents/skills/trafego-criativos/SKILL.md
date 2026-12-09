@@ -628,5 +628,6 @@ Ao final de qualquer módulo, oferecer o export. Reutiliza o design system da `/
 21. **Sem amostra silenciosa.** Verificou parte do bloco? Declarar "X de N". Nunca generalizar calado (seção 4.5).
 22. **Todo corte é declarado e consistente.** Filtro de gasto, top N ou volume aparece no output e não contradiz outra seção (seção 5.2).
 23. **Nível de análise sempre declarado.** Instância, conceito ou bloco; preferir o mesmo nível entre seções (seção 5.2).
+24. **Imagem vista, coerência visual conferida.** Quando a imagem, a miniatura ou o briefing de um criativo foi lido (prévia do anúncio, `thumbnail_url`, print do aluno), conferir se as cores, as imagens e os símbolos comunicam o Quadro, pela `.claude/rules/coerencia-visual-quadro.md` (seção "Feedback de anúncios"). Se algum elemento não comunicar, a análise traz a seção "Coerência visual com o Quadro", separada do diagnóstico por métricas.
 24. **Caminho absoluto e versão fixa.** `.env` por caminho absoluto da raiz; Graph API `v25.0` no modo App (seção 3.3).
 25. **Não produzir o criativo.** O briefing diz o que testar; a produção vai para `/copy-anuncio`, `/criativo-estatico`, `/mandala-de-anuncios` ou as skills de vídeo. Todo texto de anúncio que aparecer no briefing (gancho, headline, CTA) passa pela auto-revisão de copy do CLAUDE.md antes de ser mostrado.
